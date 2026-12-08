@@ -3,6 +3,13 @@
 Keep this file in the repo. Commit after every update so GitHub's history lets you go back to any earlier version.
 
 ## Latest
+- My Collection: clicking an alternate-art picture tile (for example GD06-001-ALT1) now opens the card popup, showing that alt art and its own "Owned (this alt art)" counter. Before, only regular tiles opened.
+- Meta Report refreshed from ExBurst (Aug 30 – Nov 28, 2026, 1,918 decklists). New top 3: Aile Strike Gundam + Strike Freedom Gundam (17.8%), Gundam + Nu Gundam (14.8%), Char's Zaku II + Zeong (14.1%). Three new archetypes (Altron Gundam (EW) + ZZ Gundam, Infinite Justice Gundam + Strike Freedom Gundam, Aegis Gundam + ZZ Gundam) have no decklist link yet and show "decklist not yet pulled".
+- Card data fix: GD06-063 GFreD (Lv.2, cost 1, 2/2) no longer shows the effect text of GD06-054 GFreD; it has no effect. Noted in SOURCES.md.
+- Ban list: added GD06-028, GD06-047 and GD06-063 to the low-cost vanilla Unit group (now 25 cards).
+- Corrected the README: files opened by double-clicking share one saved collection in Chromium browsers; Live Server and the GitHub site are separate.
+- Deck Import: the "Add missing copies to my collection" button now asks for a second click to confirm (it shows how many copies it will add). Importing or saving a deck never changes your collection on its own; the page now says so.
+- Test version: the card, meta, alternate-art, and ban-list data moved out of `index.html` into `data/*.js` (one card per line, so GitHub shows what changed). `tools/build_single_file.py` rebuilds one-file copies in `dist/`. `index.html` dropped from 651 KB to about 107 KB. Double-clicking `index.html` still works.
 - My Collection's "Add a card" search now lists each card's alternate printings under it, with a cyan "+ ADD ALT ART" button, so you can add an alternate (for example GD06-003 LR+) without re-importing from ExBurst. The original card in the list shows only your regular copies.
 - Alternate arts start at zero. In the Card Database, an original card's badge and counter now show only your regular copies, and an alternate printing has its own counter ("Owned (this alt art)") that starts at 0 and adds to your total. Alternate numbers added here follow TCGplayer's list order, which can differ from ExBurst's ALT numbers for older sets.
 - Card Database now lists alternate printings (from TCGplayer's list, including promos and Store Tournament packs) right after each original card, with a cyan border and an ID like GD04-003-ALT1. A checkbox turns them off.
